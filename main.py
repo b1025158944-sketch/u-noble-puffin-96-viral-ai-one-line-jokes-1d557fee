@@ -12,8 +12,8 @@ import os
 import sys
 
 JOKE = (
-    "The AI passed the Turing test the moment it learned to say "
-    "'per my last email'."
+    "The AI passed the Turing test the day it started replying "
+    "'per my last email' instead of answering the question."
 )
 
 
